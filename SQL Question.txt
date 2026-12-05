@@ -1,0 +1,15 @@
+what is SQL?
+why we use SQL?
+what is Data?
+what is Database?
+A database is collection of Data that can be easily access(Digitally)
+
+what is purpose of storing data in the Database is:
+Easily Accessed 
+modified
+protected
+Analyzed
+
+after that installed the postSQL Done.
+
+
